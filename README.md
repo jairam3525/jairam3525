@@ -21,4 +21,4 @@ ServiceNow CSA ✓ &nbsp;|&nbsp; CAD ✓
 
 ---
 
-<sub>Still learning. Still building. Never standing still. 🚀</sub>
+<sub>Still learning. Still building. Never standing still.</sub>
