@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hey there! I'm Jayaram 👨‍💻
 
-<!--
-**jairam3525/jairam3525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Turning curiosity into code, and ideas into applications.
 
-Here are some ideas to get you started:
+I love building for the web, experimenting with technologies, and figuring out how things work behind the scenes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring the world of **Web Development** and going deeper into **ServiceNow Platform Development**.
+
+<code>const mindset = ["Explore", "Build", "Break", "Learn", "Repeat"];</code>
+
+### ⚡ My Tech Universe
+
+`HTML` `CSS` `JavaScript` `React` `Python` `SQL` `ServiceNow` `ITSM` `Git`
+
+### 🏅 Milestones
+ServiceNow CSA ✓ &nbsp;|&nbsp; CAD ✓
+
+### 🌐 Find Me Elsewhere
+
+[LinkedIn](https://linkedin.com/in/jayaram3525) · [Email](mailto:jayaramsiddabathula08@gmail.com)
+
+---
+
+<sub>Still learning. Still building. Never standing still. 🚀</sub>
